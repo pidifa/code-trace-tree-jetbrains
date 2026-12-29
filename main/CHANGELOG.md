@@ -1,3 +1,8 @@
+## v1.3.13
+
+- Agent Skill: add type prefix convention for trace point node names (`def:`, `call:`, `api:`, `db-r:`, `db-w:`, `db-d:`, `cache-r:`, `cache-w:`, `cache-d:`, `mq:`, `loop:`, `impl:`)
+- Agent Skill: document preferred workflow format with multi-line descriptions, branching (`[<condition>]`), and workflow section isolation
+
 ## v1.3.9
 
 - Transfer repository to pidifa (github.com/pidifa/code-trace-tree-jetbrains)

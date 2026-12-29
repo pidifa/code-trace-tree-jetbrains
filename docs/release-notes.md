@@ -5,7 +5,7 @@
 </p>
 
 # What's New
-* **v1.3.9**: Repository transferred to pidifa (github.com/pidifa/code-trace-tree-jetbrains).
+* **v1.3.13**: Agent Skill: add type prefix convention for trace point node names; document preferred workflow format with multi-line descriptions, branching, and workflow section isolation.
 
 ---
 
