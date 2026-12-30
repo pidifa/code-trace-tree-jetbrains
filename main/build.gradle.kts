@@ -8,7 +8,7 @@ plugins {
 }
 
 group = "com.pidifa.codetracetree"
-val pluginVersion = "1.3.13"
+val pluginVersion = "1.3.14"
 version = pluginVersion
 
 repositories {
