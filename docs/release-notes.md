@@ -5,7 +5,7 @@
 </p>
 
 # What's New
-* **v1.3.13**: Agent Skill: add type prefix convention for trace point node names; document preferred workflow format with multi-line descriptions, branching, and workflow section isolation.
+* Agent Skill: add type prefix convention for trace point node names; document preferred workflow format with multi-line descriptions, branching, and workflow section isolation.
 
 ---
 
